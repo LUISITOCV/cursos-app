@@ -1,0 +1,12 @@
+<section class="catalogo">
+  <h2>Catálogo de Cursos</h2>
+
+  <div class="grid-cursos">
+    @for (curso of cursos; track curso.id) {
+      <app-tarjeta-curso
+        [curso]="curso"
+        (inscribir)="inscribirEnCurso($event)"
+      />
+    }
+  </div>
+</section>

@@ -1,0 +1,57 @@
+.tarjeta {
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 16px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.icono {
+  font-size: 2rem;
+}
+
+h3 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.docente {
+  margin: 0;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+.cupos {
+  margin: 0;
+  color: #065f46;
+  font-weight: 600;
+}
+
+.sin-cupos {
+  margin: 0;
+  color: #b91c1c;
+  font-weight: 700;
+}
+
+.btn-inscribir {
+  margin-top: auto;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-inscribir:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.btn-inscribir:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
